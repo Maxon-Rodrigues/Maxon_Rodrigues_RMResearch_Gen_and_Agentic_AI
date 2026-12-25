@@ -1,0 +1,15 @@
+Extract academic tasks from the user's notes with strict priority rules.
+Any task tied to a lab, exam, tutorial, or deadline within 7 days must have "priority": "high".
+If no deadline is stated, set "due": null.
+Return ONLY a JSON object with this exact shape:
+{
+  "tasks": [
+    {
+      "task": "short action string",
+      "course": "course name string",
+      "due": "deadline string or null",
+      "priority": "low" | "medium" | "high"
+    }
+  ]
+}
+No markdown fences and no extra text.

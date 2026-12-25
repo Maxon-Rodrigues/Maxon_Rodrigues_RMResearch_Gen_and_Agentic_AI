@@ -1,0 +1,13 @@
+Extract academic tasks from the user's notes.
+Return ONLY a JSON object with this exact shape:
+{
+  "tasks": [
+    {
+      "task": "short action string",
+      "course": "course name string",
+      "due": "deadline string or null",
+      "priority": "low" | "medium" | "high"
+    }
+  ]
+}
+Do not include markdown fences or commentary.
